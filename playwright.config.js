@@ -3,12 +3,8 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
-  //reporter: 'html',
-  reporter: [
-    ['html'],
-    ['allure-playwright']
-  ],
-   //retries: 1,
+  reporter: 'html',
+ 
   use: {
     browserName:'chromium',
     headless: false,
